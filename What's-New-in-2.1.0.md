@@ -15,8 +15,13 @@ And ***BD name can be now changed in LB2030C, LB3000, LB2050 which isn't availab
 
 Characteristic Explanation
 ----------
-Model number
-Manufacture name
-Current time
-Sleep time
-LED mode 
+>**Model number**
+> a
+>**Manufacture name**
+> a
+>**Current time**
+> a
+>**Sleep time**
+> a
+>**LED mode**
+> a
