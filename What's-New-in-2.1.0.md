@@ -8,5 +8,8 @@ In addition to characteristics which are already supported in elder pebBLE model
 |LB2030C| Supported     | Supported     | Supported        | Supported    | Supported |
 |LB3000 | Supported     | Supported     | Supported        | Supported    | Supported |
 |LB2050 | Not supported | Not supported | Not supported    | Supported    | Supported |
-(-> Table 1. WIZTURN beacons models and characteristics <-)
+                Table 1. WIZTURN beacons models and characteristics
+
+
+aa
 
