@@ -34,8 +34,9 @@ Characteristic Explanation
 
 >**Sleep time :**
 
-> - This can make beacon get slept for a period. 
+> - This can make beacon get slept for a period. So the beacon will not advertise packets for the time period which means devices which can scan BLE beacon advertisement signal cannot detect the beacon for the time.
 
 
 >**LED mode**
-> a
+
+> - 
