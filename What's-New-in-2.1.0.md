@@ -29,12 +29,12 @@ Characteristic Explanation
 
 >**Current time :**
 
-> - This represents the time of the beacon. You can set the current time to be at a specific time by setting it. 
+> - This represents the time of the beacon. You can set the current time of a beacon to be at a specific time by setting it. The beacon can now have its own time ticking like real clock. After current time is set, it increments current time like clocks.
 
 
 >**Sleep time :**
 
-> - a
+> - This can make beacon get slept for a period. 
 
 
 >**LED mode**
