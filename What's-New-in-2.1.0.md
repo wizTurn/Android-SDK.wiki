@@ -40,3 +40,6 @@ Characteristic Explanation
 >**LED mode :**
 
 > - Only supported by LB2050 which is usb type beacon. You can not only turn on/off LED attached to the beacon but also make it blink so that it's shining.
+
+
+You can find out code fragments added to support explained characteristics in [Code fragments added in 2.1.0](https://github.com/wizTurn/Android-SDK/wiki/Code-fragments-added-in-2.1.0)
