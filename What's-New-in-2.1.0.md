@@ -16,7 +16,6 @@ And ***BD name can be now changed in LB2030C, LB3000, LB2050 which isn't availab
 Characteristic Explanation
 ----------
 >**Model number :** model number, e.g. LB2030C, LB3000
-> a
 >**Manufacture name**
 > a
 >**Current time**
