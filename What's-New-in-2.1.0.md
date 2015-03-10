@@ -19,12 +19,20 @@ Characteristic Explanation
 
 > - model number, e.g. LB2030C, LB3000
 > - You can find out which pebBLE model you are using
+
+
 >**Manufacture name :
 
 > - DIO INTERACTIVE 
+
+
 >**Current time**
 > a
+
+
 >**Sleep time**
 > a
+
+
 >**LED mode**
 > a
