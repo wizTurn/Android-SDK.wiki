@@ -21,16 +21,16 @@ Characteristic Explanation
 > - You can find out which pebBLE model you are using
 
 
->**Manufacture name :
+>**Manufacture name :**
 
 > - DIO INTERACTIVE 
 
 
->**Current time**
+>**Current time :**
 > a
 
 
->**Sleep time**
+>**Sleep time :**
 > a
 
 
