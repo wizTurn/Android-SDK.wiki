@@ -39,4 +39,4 @@ Characteristic Explanation
 
 >**LED mode :**
 
-> - Only supported LB2050 which is usb type beacon. You can not only turn on/off LED attached to the beacon but also make it blink so that it's shining.
+> - Only supported by LB2050 which is usb type beacon. You can not only turn on/off LED attached to the beacon but also make it blink so that it's shining.
