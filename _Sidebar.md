@@ -9,3 +9,4 @@ Background
 Example
 ----------
 * Example
+* [Code fragments added in 2.1.0](https://github.com/wizTurn/Android-SDK/wiki/Code-fragments-added-in-2.1.0)
