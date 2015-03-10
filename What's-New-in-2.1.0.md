@@ -16,7 +16,8 @@ And ***BD name can be now changed in LB2030C, LB3000, LB2050 which isn't availab
 Characteristic Explanation
 ----------
 >**Model number :** model number, e.g. LB2030C, LB3000
->**Manufacture name**
+You can find out which pebBLE model you are using
+>**Manufacture name :**DIO INTERACTIVE 
 > a
 >**Current time**
 > a
