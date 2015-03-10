@@ -12,3 +12,11 @@ Table 1. WIZTURN beacons models and characteristics
 |LB2050 | Not supported | Supported     | Supported        | Not supported| Not Supported | Supported    |
 
 And ***BD name can be now changed in LB2030C, LB3000, LB2050 which isn't available in LB2030B***.
+
+Characteristic Explanation
+----------
+Model number
+Manufacture name
+Current time
+Sleep time
+LED mode 
