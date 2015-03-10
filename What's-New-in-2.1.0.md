@@ -3,3 +3,9 @@ You can find out what characteristics are supported in [Characteristics supporte
 
 In addition to characteristics which are already supported in elder pebBLE models(LB2030B), new characteristics are introduced, e.g. ***model number, manufacture name, current time and sleep time***.
 
+Model  | Battery Level | Model Number  | Manufacture Name | Current Time | Sleep Time
+-------|---
+LB2030C| Supported     | Supported     | Supported        | Supported    | Supported
+LB3000 | Supported     | Supported     | Supported        | Supported    | Supported
+LB2050 | Not supported | Not supported | Not supported    | Supported    | Supported
+Table 1. 
