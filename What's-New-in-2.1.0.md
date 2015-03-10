@@ -23,15 +23,18 @@ Characteristic Explanation
 
 >**Manufacture name :**
 
-> - DIO INTERACTIVE 
+> - DIO INTERACTIVE
+> - All Dio Interactive beacon models will have "DIO INTERACTIVE" manufacture name.
 
 
 >**Current time :**
-> a
+
+> - This represents the time of the beacon. You can set the current time to be at a specific time by setting it. 
 
 
 >**Sleep time :**
-> a
+
+> - a
 
 
 >**LED mode**
