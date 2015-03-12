@@ -30,7 +30,7 @@ public class ExampleActivity extends Activity {
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         if (requestCode == REQUEST_ENABLE_BT) {
             if (resultCode == RESULT_OK) {
-	        // TODO Okay. Now bluetooth is on. Let's scan.
+                // TODO Okay. Now bluetooth is on. Let's scan.
                 CentralManager.getInstance().startScanning();
             }
         }
