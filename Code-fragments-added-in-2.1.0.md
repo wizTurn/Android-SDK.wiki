@@ -1,5 +1,4 @@
-In this wiki page, code fragments to support new WIZTURN beacon models(LB2030C, LB3000, LB2050) will be explained. Of course, you can just consult the given sample code app and its source codes 
-in 
+In this wiki page, code fragments to support new WIZTURN beacon models(LB2030C, LB3000, LB2050) will be explained. Of course, you can just consult the given (sample code app and its source codes)[https://github.com/wizTurn/Android-SDK/tree/master/Examples/WizTurnBeaconSample].
 In order to provide newly added characteristics, some methods and helper classes are added.
 You can use to check whether it's new models or old models by invoking the following static method.
 ```
