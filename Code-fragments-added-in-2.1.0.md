@@ -11,7 +11,7 @@ if(DeviceInfoHelper.isNordicModel(peripheral.getModelNumber())) {
 }
 ```
 
-Changing characteristics
+### Changing characteristics
 ```
 BluetoothGattWriter writer = CentralManager.getInstance().getBluetoothGattWriter();
 writer.setPeripheralAccessListener(accessListener);
@@ -119,6 +119,7 @@ private PeripheralAccessListener accessListener = new PeripheralAccessListener()
 
 ```
 
+### Reading characteristics
 Also PeripheralAccessListener has new callback methods to read some properties(characteristics) as shown above code snippets.
 - public void onReadingCompleted(Peripheral peripheral,PeripheralEvent event);
 - public void onReadingFailed(Peripheral peripheral, PeripheralEvent event);
