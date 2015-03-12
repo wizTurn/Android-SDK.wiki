@@ -3,7 +3,7 @@ In order to provide newly added characteristics, some methods and helper classes
 The following code is to check whether it's new models or old models by invoking the static method.
 ```
 Peripheral peripheral = null;
-// gets an instance of Peripheral and assign it in peripheral variable
+// gets an instance of Peripheral and assigns it in peripheral variable
 if(DeviceInfoHelper.isNordicModel(peripheral.getModelNumber())) {
 	// found the new beacon model, LB2030C, LB3000, LB2050.
 } else {
@@ -12,10 +12,6 @@ if(DeviceInfoHelper.isNordicModel(peripheral.getModelNumber())) {
 ```
 
 Changing characteristics
-Also PeripheralAccessListener has new callback methods to read some properties(characteristics)
-public void onReadingCompleted(Peripheral peripheral,PeripheralEvent event);
-public void onReadingFailed(Peripheral peripheral, PeripheralEvent event);
-
 ```
 BluetoothGattWriter writer = CentralManager.getInstance().getBluetoothGattWriter();
 writer.setPeripheralAccessListener(accessListener);
@@ -122,3 +118,7 @@ private PeripheralAccessListener accessListener = new PeripheralAccessListener()
 	};
 
 ```
+
+Also PeripheralAccessListener has new callback methods to read some properties(characteristics) as shown above code snippets.
+- public void onReadingCompleted(Peripheral peripheral,PeripheralEvent event);
+- public void onReadingFailed(Peripheral peripheral, PeripheralEvent event);
