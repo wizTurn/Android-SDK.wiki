@@ -1,9 +1,9 @@
-In this wiki page, code fragments to support new WIZTURN beacon models(LB2030C, LB3000, LB2050) will be explained. Of course, you can just consult the given [sample code app and its source codes](https://github.com/wizTurn/Android-SDK/tree/master/Examples/WizTurnBeaconSample).
+In this wiki page, code fragments to support new WIZTURN beacon models(LB2030C, LB3000, LB2050) will be explained. Of course, you can just consult to the given [sample code app and its source codes](https://github.com/wizTurn/Android-SDK/tree/master/Examples/WizTurnBeaconSample).
 In order to provide newly added characteristics, some methods and helper classes are added.
-You can use to check whether it's new models or old models by invoking the following static method.
+The following code is to check whether it's new models or old models by invoking the static method.
 ```
 Peripheral peripheral = null;
-// gets an instance of Peripheral and assign it peripheral variable
+// gets an instance of Peripheral and assign it in peripheral variable
 if(DeviceInfoHelper.isNordicModel(peripheral.getModelNumber())) {
 	// found the new beacon model, LB2030C, LB3000, LB2050.
 } else {
