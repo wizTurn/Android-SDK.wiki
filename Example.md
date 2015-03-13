@@ -191,7 +191,7 @@ private PeripheralAccessListener accessListener = new PeripheralAccessListener()
 ```
 
 #### Changing multiple properties
-There's a nice fancy way to change multiple properties by just several lines of codes. MultiplePropertyChangeBuilder is present to provide a way to change multiple properties simply. The following codes demonstrates how change multiple properties. Suppose central is already connected to a beacon and authenticated. 
+There's a nice fancy way to change multiple properties by just several lines of codes. **MultiplePropertyChangeBuilder** is present to provide a way to change multiple properties simply. The following codes demonstrates how change multiple properties. Suppose central is already connected to a beacon and authenticated. 
 ```
 ...
 BluetoothGattWriter writer = CentralManager.getInstance().getBluetoothGattWriter();
