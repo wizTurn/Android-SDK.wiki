@@ -99,6 +99,7 @@ if(centralManager.isConnected()) {
 ```
 
 ### Changing properties of peripherals(beacons)
+#### Changing single property
 Changing peripheral properties(txPower, time interval, UUID, major id, minor id and so on) is little bit tricky than others.
 Suppose a peripheral is already connected and you want to change properties of it.
 Also **Keep in mind that you only change a single property at a time. After changing is completed, change another property.**
@@ -188,3 +189,5 @@ private PeripheralAccessListener accessListener = new PeripheralAccessListener()
 	}
 };
 ```
+
+#### Changing multiple properties
