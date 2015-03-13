@@ -15,12 +15,8 @@ Method 2)
 CentralManager centralManager = CentralManager.getInstance();
 centralManager.init(getApplicationContext());  // must be invoked before calling other methods in CentralManager
 ```
-
 ### Scanning
-Suppose you placed some beacons at specific and meaninful places to provide your own service. 
-Your Android smartphone will scan every peripheral(beacon) sending advertisement packet around you.
-Just play with it just found.
-#### 1. Start scanning
+#### Start scanning
 A peripheral(e.g. beacon) which sends advertisement packet to the central(e.g. your Android phone) will be 
 returned on PeripheralScanListener.onPeripheralScan(Central central, Peripheral peripheral) callback
 method. And you can play with the returned peripheral accordingly.
@@ -50,7 +46,7 @@ if(!centralManager.isBluetoothEnabled()) {
 ...
 centralManager.startScanning();
 ```
-#### 2. Stop Scanning
+#### Stop Scanning
 To stop scanning, only call CentralManager.stopScanning() as follows.
 ```
 CentralManager centralManager = CentralManager.getInstance(getApplicationContext());
@@ -61,7 +57,7 @@ Through connecting to a peripheral(e.g. beacon), you can change beacon propertie
 UUID, major id, minor id, txPower, time interval and so on. And **keep in mind that 
 only one single peripheral can be connected at a time. Multiple connection will fail.**
 
-#### 1. Connecting
+#### Connecting
 Having scanned some peripherals, connection to the found peripheral is now available.
 ```
 CentralManager centralManager = CentralManager.getInstance(getApplicationContext());
@@ -89,7 +85,7 @@ private OnConnectListener onConnectListener = new OnConnectListener() {
 	}
 };
 ```
-#### 2. Disconnecting
+#### Disconnecting
 Disconnectin to a peripheral is very easy like below. **Also keep in mind that 
 disconnection must be perforemd after connecting to one of peripherals.** Otherwise 
 your Android bluetooth behaves unexpectedly.
