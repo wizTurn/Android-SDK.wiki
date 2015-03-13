@@ -1,7 +1,7 @@
 Tables of Contents
 ----------
 * [What's New in 2.1.0](https://github.com/wizTurn/Android-SDK/wiki/What's-New-in-2.1.0)
-* [Bluetooth or BLE Jargon](https://github.com/wizTurn/Android-SDK/wiki/Bluetooth-or-BLE-Jargon)
+* [BLE(Bluetooth Low Energy) or Bluetooth Smart Jargon](https://github.com/wizTurn/Android-SDK/wiki/Bluetooth-or-BLE-Jargon)
 
 Background
 ----------
