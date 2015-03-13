@@ -27,7 +27,7 @@ Unit : dBm
 
 
 ##### Advertising frequency(Time interval)
-the number of radiation time per seconds.
+This indicates how many signals a peripheral radiates per a second.
 
 Unit : Hz
 
