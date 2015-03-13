@@ -43,14 +43,20 @@ This is a 16 byte string used to differentiate a large group of related beacons.
 Example : 
 de305d54-75b4-431b-adb2-eb6b9e546013
 
+referenced from [www.ibeacon.com](http://www.ibeacon.com/what-is-ibeacon-a-guide-to-beacons/)
+
 ##### Major
 This is a 2 byte string used to distinguish a smaller subset of beacons within the larger group. For example, if Coca-Cola had four beacons in a particular grocery store, all four would have the same Major. This allows Coca-Cola to know exactly which store its customer is in.
 
 Example :
 22
 
+referenced from [www.ibeacon.com](http://www.ibeacon.com/what-is-ibeacon-a-guide-to-beacons/)
+
 ##### Minor
 This is a 2 byte string meant to identify individual beacons. Keeping with the Coca-Cola example, a beacon at the front of the store would have its own unique Minor. This allows Coca-Cola’s dedicated app to know exactly where the customer is in the store.
 
 Example : 
 2
+
+referenced from [www.ibeacon.com](http://www.ibeacon.com/what-is-ibeacon-a-guide-to-beacons/)
