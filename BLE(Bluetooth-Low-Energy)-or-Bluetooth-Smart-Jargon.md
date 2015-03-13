@@ -20,7 +20,12 @@ Indicator how strong the advertisement signal is. The bigger RSSI is, The strong
 Unit : dBm
 
 
-##### TxPower(Transmission Power)
+##### TX Power(Transmission Power)
+
+
+Unit : dBm
+
+##### Measured Power
 Strength of advertisement signal from peripherals measured in 1 meter.
 
 Unit : dBm
@@ -31,18 +36,18 @@ This indicates how many signals a peripheral radiates per a second.
 
 Unit : Hz
 
-##### UUID(Universally unique identifier)
-A universally unique identifier (UUID) is an identifier standard used in software construction. A UUID is simply a 128-bit value. The meaning of each bit is defined by any of several variants.
 
-For human-readable display, many systems use a canonical format using hexadecimal text with inserted hyphen characters. For example:
-
+##### UUID(Universally Unique Identifier)
+This is a 16 byte string used to differentiate a large group of related beacons. For example, if Coca-Cola maintained a network of beacons in a chain of grocery stores, all Coca-Cola beacons would share the same UUID. This allows Coca-Cola’s dedicated smartphone app to know which beacon advertisements come from Coca-Cola-owned beacons.
+Example : 
 de305d54-75b4-431b-adb2-eb6b9e546013
-The intent of UUIDs is to enable distributed systems to uniquely identify information without significant central coordination. In this context the word unique should be taken to mean "practically unique" rather than "guaranteed unique". Since the identifiers have a finite size, it is possible for two differing items to share the same identifier. This is a form of hash collision. The identifier size and generation process need to be selected so as to make this sufficiently improbable in practice. Anyone can create a UUID and use it to identify something with reasonable confidence that the same identifier will never be unintentionally created by anyone to identify something else. Information labeled with UUIDs can therefore be later combined into a single database without needing to resolve identifier (ID) conflicts.
-
-Adoption of UUIDs is widespread with many computing platforms providing support for generating UUIDs and for parsing/generating their textual representation.
-
-referenced from [Wikipedia](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 ##### Major
+This is a 2 byte string used to distinguish a smaller subset of beacons within the larger group. For example, if Coca-Cola had four beacons in a particular grocery store, all four would have the same Major. This allows Coca-Cola to know exactly which store its customer is in.
+Example :
+22
 
-##### Minor 
+##### Minor
+This is a 2 byte string meant to identify individual beacons. Keeping with the Coca-Cola example, a beacon at the front of the store would have its own unique Minor. This allows Coca-Cola’s dedicated app to know exactly where the customer is in the store.
+Example : 
+2
