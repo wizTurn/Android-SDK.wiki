@@ -5,19 +5,24 @@ Bluetooth low energy (Bluetooth LE, BLE, marketed as Bluetooth Smart) is a wirel
 
 referenced from [Wikipedia](http://en.wikipedia.org/wiki/Bluetooth_low_energy)
 
+
 ##### Peripheral or Peripheral role
 BLE device is said to have peripheral role if it broadcasts its advertisement signal around. It radiate wireless radio frequency around and the behavior is called advertising.
 
+
 ##### Central or Central role
 A wireless device which can receive advertisement signal from nearby peripherals. Since android smartphones, since Lollipop, can be either peripheral or central.
+
 
 ##### RSSI(Received Signal Strength Indicator)
 Indicator how strong the advertisement signal is. The bigger RSSI is, The strong the advertisement signal is.
 Unit : dBm
 
+
 ##### TxPower(Transmission Power)
 Strength of advertisement signal from peripherals measured in 1 meter.
 Unit : dBm
+
 
 ##### Advertising frequency(Time interval)
 the number of radiation time per seconds.
