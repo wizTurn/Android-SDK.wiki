@@ -55,7 +55,7 @@ centralManager.stopScanning();
 ### Connection
 Through connecting to a peripheral(e.g. beacon), you can change beacon properties, 
 UUID, major id, minor id, txPower, time interval and so on. And **keep in mind that 
-only one single peripheral can be connected at a time. Multiple connection will fail.**
+a peripheral can be connected to only a single central,e.g. smartphone, at a time. Multiple connection will fail.**
 
 #### Connecting
 Having scanned some peripherals, connection to the found peripheral is now available.
