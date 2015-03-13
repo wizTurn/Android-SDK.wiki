@@ -11,7 +11,7 @@ BLE device is said to have peripheral role if it broadcasts its advertisement si
 
 
 ##### Central or Central role
-A wireless device which can receive advertisement signal from nearby peripherals. Since android smartphones, since Lollipop, can be either peripheral or central.
+A device which can receive advertisement signal from nearby peripherals. Android smartphones, since Lollipop, can be either peripheral or central.
 
 
 ##### RSSI(Received Signal Strength Indicator)
