@@ -7,7 +7,7 @@ referenced from [Wikipedia](http://en.wikipedia.org/wiki/Bluetooth_low_energy)
 
 
 ##### Peripheral or Peripheral role
-BLE device is said to have peripheral role if it broadcasts its advertisement signal around. It radiate wireless radio frequency around and the behavior is called advertising.
+BLE device is said to have peripheral role if it broadcasts its advertisement signal around. It radiates wireless radio frequency around and the behavior is called advertising.
 
 
 ##### Central or Central role
@@ -21,7 +21,7 @@ Unit : dBm
 
 
 ##### TX Power(Transmission Power)
-
+Literally the strength of advertisement signal when it's transmitted from peripherals.
 
 Unit : dBm
 
