@@ -16,14 +16,33 @@ A wireless device which can receive advertisement signal from nearby peripherals
 
 ##### RSSI(Received Signal Strength Indicator)
 Indicator how strong the advertisement signal is. The bigger RSSI is, The strong the advertisement signal is.
+
 Unit : dBm
 
 
 ##### TxPower(Transmission Power)
 Strength of advertisement signal from peripherals measured in 1 meter.
+
 Unit : dBm
 
 
 ##### Advertising frequency(Time interval)
 the number of radiation time per seconds.
+
 Unit : Hz
+
+##### UUID(Universally unique identifier)
+A universally unique identifier (UUID) is an identifier standard used in software construction. A UUID is simply a 128-bit value. The meaning of each bit is defined by any of several variants.
+
+For human-readable display, many systems use a canonical format using hexadecimal text with inserted hyphen characters. For example:
+
+de305d54-75b4-431b-adb2-eb6b9e546013
+The intent of UUIDs is to enable distributed systems to uniquely identify information without significant central coordination. In this context the word unique should be taken to mean "practically unique" rather than "guaranteed unique". Since the identifiers have a finite size, it is possible for two differing items to share the same identifier. This is a form of hash collision. The identifier size and generation process need to be selected so as to make this sufficiently improbable in practice. Anyone can create a UUID and use it to identify something with reasonable confidence that the same identifier will never be unintentionally created by anyone to identify something else. Information labeled with UUIDs can therefore be later combined into a single database without needing to resolve identifier (ID) conflicts.
+
+Adoption of UUIDs is widespread with many computing platforms providing support for generating UUIDs and for parsing/generating their textual representation.
+
+referenced from [Wikipedia](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+##### Major
+
+##### Minor 
