@@ -4,6 +4,7 @@ What WIZTURN SDK does
 WIZTURN SDK is a library which can manipulate WIZTURN beacons(pebBLE) and scan nearby iBeacon compatible beacons. It makes developers to create an Android application communicating with peripherals(e.g. beacons) without delving into Android BLE or Bluetooth API in details. Only Android 4.3+ supported.
 
 Before making use of our library, Android Manifest must be configured as follows.
+```
 <manifest>
         ...
         <!-- Include following permission for allowing applications to connect to paired bluetooth devices -->
@@ -12,6 +13,7 @@ Before making use of our library, Android Manifest must be configured as follows
         <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
         ...
     </manifest>
+```
 
 To give you an idea, take a look at the following code snippet which scans nearby beacons.
 ```
