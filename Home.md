@@ -6,13 +6,13 @@ WIZTURN SDK is a library which can manipulate WIZTURN beacons(pebBLE) and scan n
 Before making use of our library, Android Manifest must be configured as follows.
 ```
 <manifest>
-        ...
-        <!-- Include following permission for allowing applications to connect to paired bluetooth devices -->
-        <uses-permission android:name="android.permission.BLUETOOTH"/>
-        <!-- Include following permission for allowing applications to discover and pair bluetooth devices -->
-        <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
-        ...
-    </manifest>
+    ...
+    <!-- Include following permission for allowing applications to connect to paired bluetooth devices -->
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <!-- Include following permission for allowing applications to discover and pair bluetooth devices -->
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    ...
+</manifest>
 ```
 
 To give you an idea, take a look at the following code snippet which scans nearby beacons.
